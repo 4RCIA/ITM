@@ -1,7 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
-h1{
-    font-size: 100px;
+h2{
+    font-size: 50px;
     font-family: "Bebas Neue", sans-serif;
     font-weight: 400;
     font-style: normal;
+}
+.buscar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(201, 202, 201);
+    gap: 20px;
+    height: 500px;
+}
+.busqueda{
+    height: 40px;
+    width: 520px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.212);
+    background-color: rgba(238, 238, 238, 0.993);
+}
+.buscarB{
+    background-color: black;
+    color: aliceblue;
+    height: 60px;
+    width: 120px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
 }
